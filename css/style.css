@@ -1,0 +1,278 @@
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+        * {
+            margin: 0;
+            padding: 0;
+            border: 0;
+            outline: 0;
+            text-decoration: none;
+            list-style: none;
+            box-sizing: border-box;
+        }
+        
+         :root {
+            --color-primary: #6c63ff;
+            --color-success: #00bf8e;
+            --color-warning: #f7c94b;
+            --color-danger: #f75842;
+            --color-danger-variant: rgba(247, 88, 66, 0.4);
+            --color-white: #ffffff;
+            --color-blue: rgb(2, 120, 212);
+            --color-black: #000000;
+            --color-bg: #1f2641;
+            --color-bg1: #2e3267;
+            --color-bg2: #424890;
+            --container-width-lg: 80%;
+            --container-width-md: 90%;
+            --container-width-sm: 94%;
+            --transitions: all 0.3s ease-in-out;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.7;
+            color: var(--color-white);
+            background: var(--color-bg);
+        }
+        
+        .container {
+            width: var(--container-width-lg);
+            margin: 0 auto;
+        }
+        
+        section {
+            padding: 6rem 0;
+        }
+        
+        section h2 {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+        
+        h1,
+        h2,
+        h3,
+        h4,
+        h5 {
+            line-height: 1.2;
+        }
+        
+        h1 {
+            font-size: 2.4rem;
+        }
+        
+        h2 {
+            font-size: 2rem;
+        }
+        
+        h3 {
+            font-size: 1.6rem;
+        }
+        
+        h4 {
+            font-size: 1.3rem;
+        }
+        
+        h5 {
+            font-size: 1.2rem;
+        }
+        
+        a {
+            color: var(--color-white);
+        }
+        
+        img {
+            width: 100%;
+            display: block;
+            object-fit: cover;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: var(--color-white);
+            color: var(--color-black);
+            padding: 0.8rem 1.6rem;
+            border: 1px solid transparent;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        
+        .btn:hover {
+            background: transparent;
+            color: var(--color-white);
+            border-color: var(--color-white);
+        }
+        
+        .btn-primary {
+            background: var(--color-danger);
+            color: var(--color-white);
+        }
+        /* Logo */
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo a {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+        
+        .logo img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .logo h1 {
+            margin: 0;
+            padding: 0;
+            font-size: 25px;
+            line-height: 1;
+            color: rgb(55, 181, 255);
+            font-family: "montserrat", sans-serif;
+            white-space: nowrap;
+        }
+        /* NAVBAR */
+        
+        nav {
+            background: transparent;
+            width: 100%;
+            height: 5rem;
+            position: fixed;
+            top: 0;
+            z-index: 15;
+        }
+        
+        .nav_container {
+            height: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-left: 70px;
+        }
+        
+        nav button {
+            display: none;
+        }
+        
+        .nav_menu {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            margin-left: 200px;
+        }
+        
+        .nav_menu a {
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+        
+        .nav_menu a:hover {
+            color: rgb(55, 181, 255);
+        }
+        
+        .nav_menu a {
+            position: relative;
+            text-decoration: none;
+        }
+        
+        .nav_menu a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -5px;
+            width: 0;
+            height: 2px;
+            background: rgb(55, 181, 255);
+            transition: width 0.1s ease;
+        }
+        
+        .nav_menu a:hover::after {
+            width: 100%;
+        }
+        /* HEADER SECTION */
+        
+        header {
+            height: 70vh;
+            top: 8rem;
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 10rem;
+        }
+        
+        .header_container {
+            display: grid;
+            align-items: center;
+            height: 100%;
+        }
+        
+        .header h1 {
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+            font-family: "Montserrat", sans-serif;
+        }
+        
+        .header p {
+            font-size: 20px;
+            font-weight: 400;
+            font-family: "Montserrat", sans-serif;
+            margin-bottom: 0.8rem;
+        }
+        
+        .we-do {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.1rem;
+            font-size: 25px;
+            font-weight: 500;
+            margin-bottom: 0.8rem;
+        }
+        
+        .we-do-type {
+            color: rgb(55, 181, 255);
+            font-weight: bold;
+            display: inline-flex;
+            align-items: center;
+            font-size: 25px;
+        }
+        
+        .btn {
+            width: 160px;
+            height: 40px;
+            background: #1d8b9e;
+            border: none;
+            margin-top: 1.2rem;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background .2s ease, color .2s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            line-height: 1;
+            color: var(--color-black);
+            font-weight: 500;
+            text-decoration: none;
+        }
+        
+        .btn a {
+            color: black;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            width: 100%;
+            height: 100%;
+        }
+        
+        .btn:hover {
+            background: #68dde6;
+            color: #00aeff;
+        }
